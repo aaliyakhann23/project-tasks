@@ -762,3 +762,125 @@ nav{
     transition:all 0.4s ease-out;
 
 }
+footer{
+    width:100%;
+    height:60vh;
+    
+    margin-top:80px;
+    
+    display:flex;
+    gap:20px;
+    
+}
+.footer-links{
+    width:25%;
+    height:90%;
+    
+    
+}
+.ftr-img{
+    display:flex;
+    justify-content: center;
+    
+}
+.ftr-img img{
+    padding:30px 30px;
+    height:120px;
+    width:150px;
+    
+}
+.ftr-social-icon{
+    display:flex;
+    justify-content: center;
+    gap:30px;
+    padding:40px 0;
+}
+.ftr-social-icon i{
+    font-size: 30px;
+
+}
+.ftr-head{
+    padding:40px 40px;
+     position:relative;
+    overflow: hidden;
+
+}
+.ftr-head h2{
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: 500;
+}
+.ftr-head a{
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-top: 20px;
+    color:rgb(45, 44, 44);
+    position:relative;
+   
+}
+
+.ftr-head button{
+    margin-top: 20px;
+    padding:10px 15px;
+    border-radius: 15px;
+    background-color: black;
+    color:white;
+    border:none;
+}
+.ftr-head a::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0;
+    height: 1px;
+    background-color: rgb(44, 44, 44);
+    transition: width 0.3s ease;
+    
+}
+
+.ftr-head a:hover::before {
+    width:30%;
+    
+}
+.ftr-head a:hover{
+    color:#999;
+}
+.ftr-social-icon i:hover{
+    transform:scale(1.3);
+    color:#8a8b8d;
+    transition:all 0.4s ease-out;
+
+}
+.ftr-head button:hover{
+    background-color: #797979;
+    color: white;
+    transition:all 0.2s ease-in-out;
+
+}
+.copyright{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.copyright h2{
+    padding:40px 20px;
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 400;
+    color:#999;
+
+}
+.branding button:hover{
+    background-color: #f0f4f8;
+    color:black;
+    transition:all 0.3s ease-in-out;
+}
+.contact-text button:hover{
+    background-color: #8d8d8d;
+    color:black;
+    transition:all 0.2s ease-in-out;
+}
